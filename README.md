@@ -1,4 +1,5 @@
 > This repository is a copy of [ASTOR](https://github.com/SpoonLabs/astor) that I used for my thesis project.
+> My part: with my thesis partner, I extended the fitness function of its genetic algorithm with a small penalty for each edit, to favour smaller fixes.
 
 # ASTOR: A Program Repair Library for Java
 
