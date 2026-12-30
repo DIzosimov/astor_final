@@ -1,5 +1,4 @@
 > This repository is a copy of [ASTOR](https://github.com/SpoonLabs/astor) that I used for my thesis project.
-> My role: developer. What I did: [PLACEHOLDER — not yet told to this worker: what did you change or evaluate?]
 
 # ASTOR: A Program Repair Library for Java
 
